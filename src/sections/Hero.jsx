@@ -149,7 +149,7 @@ export default function Hero() {
 
         <div className={styles.visual}>
           <span className={styles.backArch} aria-hidden="true" />
-          <div className={`${styles.arch} ${index === 0 ? styles.archCampus : ''}`}>
+          <div className={styles.arch}>
             {SLIDES.map((slide, i) => (
               <div key={slide.id} className={`${styles.photo} ${i === index ? styles.photoActive : ''}`}>
                 <ResponsiveImage

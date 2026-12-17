@@ -279,10 +279,6 @@
   box-shadow: var(--shadow-lg);
 }
 
-.archCampus {
-  aspect-ratio: 3 / 2;
-}
-
 .photo {
   position: absolute;
   inset: 0;
@@ -532,10 +528,6 @@
 
   .arch {
     aspect-ratio: 1 / 1;
-  }
-
-  .archCampus {
-    aspect-ratio: 3 / 2;
   }
 }
 

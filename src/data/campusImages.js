@@ -20,15 +20,7 @@ import { PHOTOS } from './imageMapping';
  */
 export const IMAGES = {
   heroSlides: [
-    {
-      image: {
-        publicPath: 'ECR Campus Photos/aais-school.jpg',
-        width: 528,
-        height: 336,
-        alt: 'The brick exterior of Akshar Arbol International School’s ECR campus.',
-      },
-      focal: '50% 50%',
-    },
+    { image: PHOTOS.campus, focal: '70% 50%' },
     { image: PHOTOS.scienceLab, focal: '40% 32%' },
     { image: PHOTOS.studentLaptop, focal: '40% 32%' },
   ],
