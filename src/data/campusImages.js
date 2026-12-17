@@ -20,7 +20,15 @@ import { PHOTOS } from './imageMapping';
  */
 export const IMAGES = {
   heroSlides: [
-    { image: PHOTOS.campus, focal: '50% 62%' },
+    {
+      image: {
+        publicPath: 'ECR Campus Photos/aais-school.jpg',
+        width: 528,
+        height: 336,
+        alt: 'The brick exterior of Akshar Arbol International School’s ECR campus.',
+      },
+      focal: '50% 62%',
+    },
     { image: PHOTOS.scienceLab, focal: '40% 32%' },
     { image: PHOTOS.studentLaptop, focal: '40% 32%' },
   ],
@@ -29,7 +37,15 @@ export const IMAGES = {
     earlyYears: { image: PHOTOS.ropeTunnel, focal: '45% 42%' },
     primary: { image: PHOTOS.studentFootball, focal: '50% 18%' },
     secondary: { image: PHOTOS.studentReading, focal: '40% 30%' },
-    senior: { image: PHOTOS.studentMicroscope, focal: '60% 32%' },
+    senior: {
+      image: {
+        publicPath: 'ECR Campus Photos/senior/lab.jpg',
+        width: 6720,
+        height: 4480,
+        alt: 'A senior student conducting a science experiment in the laboratory.',
+      },
+      focal: '60% 32%',
+    },
   },
   difference: {
     inquiry: { image: PHOTOS.studentWriting, focal: '62% 25%' },

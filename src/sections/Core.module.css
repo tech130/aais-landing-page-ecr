@@ -14,7 +14,7 @@
 .statement {
   position: relative;
   margin: 0;
-  padding-top: clamp(2.5rem, 2rem + 2vw, 4rem);
+  padding-top: clamp(2.5rem, rem + 2vw, 4rem);
 }
 
 /* Oversized opening quote mark */

@@ -17,12 +17,15 @@ export default function ResponsiveImage({
   decorative = false,
   className,
 }) {
-  const meta = manifest[image.file];
+  const meta = image.publicPath ? image : manifest[image.file];
+  const src = image.publicPath
+    ? `${IMAGE_BASE}${image.publicPath.split('/').map(encodeURIComponent).join('/')}`
+    : `${IMAGE_BASE}${meta.file}`;
 
   return (
     <img
       className={className}
-      src={`${IMAGE_BASE}${meta.file}`}
+      src={src}
       width={meta.width}
       height={meta.height}
       alt={decorative ? '' : image.alt}

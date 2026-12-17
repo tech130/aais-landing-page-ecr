@@ -27,11 +27,12 @@ export default function Core() {
         />
 
         <div className={styles.feature}>
-          <Reveal as="blockquote" className={styles.statement}>
-               <span className={styles.closeQuote} aria-hidden="true">
+          <Reveal className={styles.statement}>
+      
+            <p>
+                       <span className={styles.closeQuote} aria-hidden="true">
                 “
               </span>
-            <p>
               {CORE_STATEMENT.map((part) =>
                 part.highlight ? <strong key={part.text}>{part.text}</strong> : <span key={part.text}>{part.text}</span>,
               )}
