@@ -57,7 +57,7 @@ export const CAMPUS = {
 export const SISTER_CAMPUS = {
   name: 'T. Nagar',
   address: '7/2, Chari St, T. Nagar, Chennai, Tamil Nadu 600017',
-  phone: { display: '+91-7305972752', tel: '+917305972752' },
+  phone: { display: '+91 73059 72752', tel: '+917305972752' },
   note: 'Where the AAIS story began in 2011. Toddler to Grade 12, with Cambridge AS/A in Grades 11 & 12.',
 };
 
