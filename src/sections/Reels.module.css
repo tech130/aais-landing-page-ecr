@@ -16,6 +16,29 @@
   display: none;
 }
 
+.mobileControls {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: calc(var(--space-5) * -1);
+  padding-bottom: var(--space-4);
+}
+
+.nextReel {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--ink);
+}
+
+.nextReel svg {
+  width: 20px;
+  height: 20px;
+}
+
 .item {
   flex: 1 0 clamp(170px, 46vw, 210px);
   scroll-snap-align: center;
@@ -200,4 +223,10 @@
 .openLink svg {
   width: 16px;
   height: 16px;
+}
+
+@media (min-width: 760px) {
+  .mobileControls {
+    display: none;
+  }
 }

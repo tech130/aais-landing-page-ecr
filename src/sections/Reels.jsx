@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { ExternalLink, Play } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { ArrowRight, ExternalLink, Play } from 'lucide-react';
 import { InstagramIcon } from '../components/common/BrandIcons';
 import Modal from '../components/common/Modal';
 import SectionTitle from '../components/ui/SectionTitle';
@@ -13,6 +13,14 @@ import styles from './Reels.module.css';
  */
 export default function Reels() {
   const [activeReel, setActiveReel] = useState(null);
+  const stripRef = useRef(null);
+
+  const showNextReel = () => {
+    const strip = stripRef.current;
+    const nextCard = strip?.querySelector('li:nth-child(2)');
+    if (!strip || !nextCard) return;
+    strip.scrollBy({ left: nextCard.offsetLeft - strip.firstElementChild.offsetLeft, behavior: 'smooth' });
+  };
 
   return (
     <section className="section" aria-labelledby="reels-title">
@@ -30,7 +38,7 @@ export default function Reels() {
         />
       </div>
 
-      <ul className={styles.strip}>
+      <ul ref={stripRef} className={styles.strip}>
         {REELS.map((reel, index) => (
           <li key={reel.id} className={styles.item}>
             <button type="button" className={styles.card} onClick={() => setActiveReel(reel)}>
@@ -57,6 +65,12 @@ export default function Reels() {
           </li>
         ))}
       </ul>
+
+      <div className={`container ${styles.mobileControls}`}>
+        <button type="button" className={styles.nextReel} onClick={showNextReel} aria-label="Show next reel">
+          <ArrowRight aria-hidden="true" />
+        </button>
+      </div>
 
       <div className={`container ${styles.follow}`}>
         <a href={INSTAGRAM.url} className={styles.followBtn} target="_blank" rel="noopener noreferrer">
