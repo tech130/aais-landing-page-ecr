@@ -21,7 +21,15 @@ import { PHOTOS } from './imageMapping';
 export const IMAGES = {
   heroSlides: [
     { image: PHOTOS.campus, focal: '70% 50%' },
-    { image: PHOTOS.scienceLab, focal: '40% 32%' },
+    {
+      image: {
+        publicPath: 'ECR Campus Photos/senior/aais-library.JPG',
+        width: 3872,
+        height: 2592,
+        alt: 'The library at the ECR campus.',
+      },
+      focal: '85% 40%',
+    },
     { image: PHOTOS.studentLaptop, focal: '40% 32%' },
   ],
   founder: PHOTOS.founder,
@@ -55,12 +63,12 @@ export const IMAGES = {
     },
     senior: {
       image: {
-        publicPath: 'ECR Campus Photos/senior/SAM_1900.JPG',
+        publicPath: 'ECR Campus Photos/secondary/aais-class-room-web.jpg',
         width: 3872,
         height: 2592,
-        alt: 'A senior student selects a book from the ECR campus library shelves.',
+        alt: 'Students learn together in a classroom at the ECR campus.',
       },
-      focal: '70% 40%',
+      focal: '50% 50%',
     },
   },
   difference: {

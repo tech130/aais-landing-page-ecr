@@ -40,6 +40,10 @@
   line-height: var(--lh-snug);
 }
 
+.noWrap {
+  white-space: nowrap;
+}
+
 @media (min-width: 640px) {
   .ledger {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -47,6 +51,10 @@
 
   .entry {
     padding: var(--space-8) var(--space-6);
+  }
+
+  .entryTitle {
+    min-height: calc(2.5 * 1em);
   }
 
   .entry:nth-child(odd) {

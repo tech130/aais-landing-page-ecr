@@ -7,6 +7,18 @@ import { HIGHLIGHTS } from '../data/campus';
 import { IMAGES } from '../data/campusImages';
 import styles from './About.module.css';
 
+function renderHighlightText(text) {
+  return text.split(/(T\. Nagar)/g).map((part, index) =>
+    part === 'T. Nagar' ? (
+      <span key={index} className={styles.noWrap}>
+        {part}
+      </span>
+    ) : (
+      part
+    ),
+  );
+}
+
 /**
  * Know AAIS: the welcome set as a prospectus opening, four campus highlights
  * as a numbered ledger, and the founder's story beside his framed portrait.
@@ -36,8 +48,8 @@ export default function About() {
                 </span>
                 <Icon aria-hidden="true" strokeWidth={1.5} />
               </p>
-              <h3 className={styles.entryTitle}>{title}</h3>
-              <p>{text}</p>
+              <h3 className={styles.entryTitle}>{renderHighlightText(title)}</h3>
+              <p>{renderHighlightText(text)}</p>
             </Reveal>
           ))}
         </ol>

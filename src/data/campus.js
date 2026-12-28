@@ -45,20 +45,20 @@ export const CAMPUS = {
     { grades: 'Grade 6 to Grade 10', programme: 'Cambridge Lower Secondary & IGCSE' },
     { grades: 'Grade 11 & 12', programme: 'IB Diploma Programme (DP)' },
   ],
-  /** Senior School differs by location: IB DP at ECR, Cambridge AS/A at T. Nagar. */
+  /** Senior School differs by location: IB DP at ECR, Cambridge AS & A at T. Nagar. */
   senior: {
     programme: 'IB Diploma Programme',
     points: ['IB Diploma Programme', 'Cambridge AS & A Levels', 'Career Counselling'],
     curriculum: 'IB Diploma Programme (DP)',
-    note: 'Cambridge AS & A Levels are offered at our T. Nagar location.',
+    note: 'Cambridge AS & A Levels are offered at our T. Nagar location.',
   },
 };
 
 export const SISTER_CAMPUS = {
-  name: 'T. Nagar',
-  address: '7/2, Chari St, T. Nagar, Chennai, Tamil Nadu 600017',
+  name: 'T. Nagar',
+  address: '7/2, Chari St, T. Nagar, Chennai, Tamil Nadu 600017',
   phone: { display: '+91 73059 72752', tel: '+917305972752' },
-  note: 'Where the AAIS story began in 2011. Toddler to Grade 12, with Cambridge AS/A in Grades 11 & 12.',
+  note: 'Where the AAIS story began in 2011. Toddler to Grade 12, with Cambridge AS & A in Grades 11 & 12.',
 };
 
 /** Official hero slider lines, with ECR context. */

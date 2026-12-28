@@ -27,7 +27,7 @@ export const PROGRAMMES = [
     id: 'primary',
     title: 'Primary School',
     programme: 'Launch Programme',
-    age: '6 to 10',
+    age: '6 to 11',
     icon: Backpack,
     ...IMAGES.stages.primary,
     description:

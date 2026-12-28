@@ -19,7 +19,7 @@ export const CORE_VALUES = [
     id: 'transformational',
     title: 'Transformational Learning',
     icon: Lightbulb,
-    text: "Schools have the power to transform lives. At AI, students are empowered to explore their interests, discover their strengths and pursue their aspirations",
+    text: "Schools have the power to transform lives. At AAIS, students are empowered to explore their interests, discover their strengths and pursue their aspirations",
   },
   {
     id: 'future-ready',

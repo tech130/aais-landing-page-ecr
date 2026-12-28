@@ -22,9 +22,9 @@ export const FAQS = [
         caption: 'Curriculum by location and grade',
         head: ['Location', 'Grades', 'Programme'],
         rows: [
-          ['T. Nagar & ECR', 'Toddler to Grade 5', 'IB Primary Years Programme (PYP)'],
-          ['T. Nagar & ECR', 'Grade 6 to Grade 10', 'Cambridge Lower Secondary & IGCSE'],
-          ['T. Nagar', 'Grade 11 & 12', 'Cambridge AS/A'],
+          ['T. Nagar & ECR', 'Toddler to Grade 5', 'IB Primary Years Programme (PYP)'],
+          ['T. Nagar & ECR', 'Grade 6 to Grade 10', 'Cambridge Lower Secondary & IGCSE'],
+          ['T. Nagar', 'Grade 11 & 12', 'Cambridge AS & A'],
           ['ECR', 'Grade 11 & 12', 'IB Diploma Programme (DP)'],
         ],
       },
@@ -41,7 +41,7 @@ export const FAQS = [
     answer: [
       {
         type: 'p',
-        text: "We are a complete K‑12 school across both locations, T. Nagar and ECR. As Chennai's first IB PYP school, we've been at this for over 15 years.",
+        text: "We are a complete K‑12 school across both locations, T. Nagar and ECR. As Chennai's first IB PYP school, we've been at this for over 15 years.",
       },
     ],
   },
