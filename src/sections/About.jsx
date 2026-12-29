@@ -68,9 +68,13 @@ export default function About() {
           </div>
           <div className={styles.founderBody}>
             <p className={styles.founderEyebrow}>Our Founder</p>
-            <h3 className={styles.founderTitle}>{ABOUT.founder.heading}</h3>
+            <h3 className={styles.founderTitle}>{ABOUT.founder.heading.split(/(Sri R\. Subramanian)/g).map((part, index) => part === 'Sri R. Subramanian' ? <span key={index} className={styles.noWrap}>{part}</span> : part)}</h3>
             {ABOUT.founder.paragraphs.map((paragraph) => (
-              <p key={paragraph.slice(0, 24)}>{paragraph}</p>
+              <p key={paragraph.slice(0, 24)}>
+                {paragraph.split(/(Sri\. R\. Subramanian|R\. Subramanian and Company)/g).map((part, index) =>
+                  (part === 'Sri. R. Subramanian' || part === 'R. Subramanian and Company') ? <span key={index} className={styles.noWrap}>{part}</span> : part,
+                )}
+              </p>
             ))}
           </div>
         </Reveal>
