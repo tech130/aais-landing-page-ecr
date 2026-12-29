@@ -8,8 +8,8 @@ import FormField from './FormField';
 import styles from './AdmissionForm.module.css';
 
 /**
- * Admission enquiry form – the same seven fields, in the same order, on
- * every AAIS landing page: Name, Phone Number, Email, City, Current Grade,
+ * Admission enquiry form – the same eight fields, in the same order, on
+ * every AAIS landing page: Parent Name, Student Name, Phone Number, Email, City, Current Grade,
  * Current School, Campus (preselected to this page's campus).
  *
  * Behaviour comes from useAdmissionForm; this file is only Design B's look:

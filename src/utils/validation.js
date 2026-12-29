@@ -1,8 +1,9 @@
 import { CAMPUS_OPTIONS, DEFAULT_CAMPUS, GRADE_OPTIONS } from '../data/formOptions';
 
-/** The seven enquiry fields. Location starts on this landing page's location. */
+/** The eight enquiry fields. Location starts on this landing page's location. */
 export const INITIAL_ENQUIRY = {
-  name: '',
+  parentName: '',
+  studentName: '',
   phone: '',
   email: '',
   city: '',
@@ -39,8 +40,12 @@ export function validateField(name, values) {
   const value = (values[name] ?? '').trim();
 
   switch (name) {
-    case 'name':
-      if (!value) return 'Please enter your name.';
+    case 'parentName':
+      if (!value) return 'Please enter the parent or guardian name.';
+      if (value.length < 2 || !NAME_LIKE.test(value)) return 'Enter a valid name.';
+      return '';
+    case 'studentName':
+      if (!value) return 'Please enter the student name.';
       if (value.length < 2 || !NAME_LIKE.test(value)) return 'Enter a valid name.';
       return '';
     case 'phone':

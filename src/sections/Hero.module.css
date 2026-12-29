@@ -381,7 +381,6 @@
   display: grid;
   border-radius: var(--radius-lg);
   background: var(--card);
-  box-shadow: var(--shadow-lg);
 }
 
 .stub {

@@ -1,5 +1,5 @@
-/* Design B form: soft paper controls on a grid. The grid holds the seven
-   fields plus the submit button as its eighth cell, so it tiles evenly:
+/* Design B form: soft paper controls on a grid. The grid holds the eight
+   fields plus the submit button as its ninth cell, so it tiles evenly:
    4 × 2 in the hero ticket, 2 × 4 in the contact card, 1 × 8 on phones.
    Column count follows the form's own width (container query). */
 

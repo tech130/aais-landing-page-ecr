@@ -15,6 +15,8 @@ import { normalisePhone } from '../utils/validation';
  * Request contract (POST, JSON):
  * {
  *   "name": "Priya Raman",
+ *   "parentName": "Priya Raman",
+ *   "studentName": "Aarav Raman",
  *   "phone": "+919876543210",
  *   "email": "parent@example.com",
  *   "city": "Chennai",
@@ -44,7 +46,9 @@ export const isEnquiryApiConfigured = () => API_URL.length > 0;
 
 export function buildEnquiryPayload(values, formLocation) {
   return {
-    name: values.name.trim(),
+    name: values.parentName.trim(),
+    parentName: values.parentName.trim(),
+    studentName: values.studentName.trim(),
     phone: normalisePhone(values.phone),
     email: values.email.trim().toLowerCase(),
     city: values.city.trim(),

@@ -1,7 +1,7 @@
 import { CAMPUS } from './campus';
 
 /**
- * Admission enquiry form definition – exactly seven fields, in this order,
+ * Admission enquiry form definition – eight required fields, in this order,
  * on every AAIS landing page. The form components render from this list.
  */
 export const GRADE_OPTIONS = [
@@ -18,7 +18,8 @@ export const CAMPUS_OPTIONS = [CAMPUS.formValue];
 export const DEFAULT_CAMPUS = CAMPUS.formValue;
 
 export const FORM_FIELDS = [
-  { name: 'name', label: 'Name', type: 'text', placeholder: 'Your full name', autoComplete: 'name', maxLength: 80 },
+  { name: 'parentName', label: 'Parent Name', type: 'text', placeholder: 'Parent or guardian full name', autoComplete: 'name', maxLength: 80 },
+  { name: 'studentName', label: 'Student Name', type: 'text', placeholder: 'Student full name', autoComplete: 'off', maxLength: 80 },
   {
     name: 'phone',
     label: 'Phone Number',
