@@ -64,7 +64,18 @@ export default function About() {
 
         <Reveal as="article" className={styles.founder}>
           <div className={styles.plaque}>
-            <ResponsiveImage image={IMAGES.founder} />
+            <div className={styles.founderArtwork}>
+              <ResponsiveImage image={IMAGES.founder} />
+              <div className={styles.founderQuote}>
+                <p lang="sa" className={styles.quoteSanskrit}>
+                  विद्या ददाति विनयं विनयाद् याति पात्रताम् ।<br />
+                  पात्रत्वात् धनम् आप्नोति धनाद् धर्मं ततः सुखम् ॥
+                </p>
+                <p lang="en" className={styles.quoteTranslation}>
+                  knowledge gives humility; humility brings worthiness; worthiness earns wealth; wealth enables righteous deeds (dharma); and from that comes happiness.
+                </p>
+              </div>
+            </div>
           </div>
           <div className={styles.founderBody}>
             <p className={styles.founderEyebrow}>Our Founder</p>

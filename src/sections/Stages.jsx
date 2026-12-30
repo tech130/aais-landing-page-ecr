@@ -8,12 +8,14 @@ import { useMediaQuery } from '../hooks/useMediaQuery';
 import styles from './Stages.module.css';
 
 /**
- * Stages of Excellence as a stage explorer: the four stages form a path
+ * Stages of Excellence as a stage explorer: the stages form a path
  * (a tab list) and the chosen stage opens as a spread – arch photograph,
  * programme, points, curriculum and the grades it covers.
  */
 export default function Stages() {
   const [activeId, setActiveId] = useState(PROGRAMMES[0].id);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
   const isDesktop = useMediaQuery('(min-width: 1000px)');
   const pathRef = useRef(null);
   const tabRefs = useRef({});
@@ -35,6 +37,26 @@ export default function Stages() {
       behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
     });
   }, [activeId, isDesktop]);
+
+  useEffect(() => {
+    if (
+      isHovered ||
+      isFocused ||
+      PROGRAMMES.length < 2 ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      setActiveId((currentId) => {
+        const currentIndex = PROGRAMMES.findIndex((stage) => stage.id === currentId);
+        return PROGRAMMES[(currentIndex + 1) % PROGRAMMES.length].id;
+      });
+    }, 5000);
+
+    return () => window.clearTimeout(timer);
+  }, [activeId, isHovered, isFocused]);
 
   const onKeyDown = (event) => {
     const current = PROGRAMMES.findIndex((stage) => stage.id === activeId);
@@ -74,6 +96,12 @@ export default function Stages() {
             aria-label="Stages of Excellence"
             aria-orientation={isDesktop ? 'vertical' : 'horizontal'}
             onKeyDown={onKeyDown}
+            onPointerEnter={() => setIsHovered(true)}
+            onPointerLeave={() => setIsHovered(false)}
+            onFocus={() => setIsFocused(true)}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) setIsFocused(false);
+            }}
           >
             {PROGRAMMES.map((stage, index) => {
               const selected = stage.id === activeId;

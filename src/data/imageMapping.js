@@ -94,6 +94,6 @@ export const PHOTOS = {
     file: 'akshar-arbol-founder-sri-r-subramanian',
     source: 'founder-sri-r-subramanian',
     campus: 'Shared',
-    alt: 'Portrait of the founder, Sri R. Subramanian, beside the Sanskrit motto “Yad bhavam tad bhavati. You become what you believe”.',
+    alt: 'Portrait of the founder, Sri R. Subramanian.',
   },
 };

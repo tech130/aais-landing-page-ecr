@@ -24,7 +24,7 @@ export const TESTIMONIALS = [
     quote:
       'The holistic education I received at AAIS gave me the tools to think critically and adapt to any challenge. It laid the foundation for my university success.',
     name: 'Ananya Reddy',
-    role: 'Alumnus',
+    role: 'Alumna',
   },
   {
     id: 'priya-raman',

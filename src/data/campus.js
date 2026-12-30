@@ -34,7 +34,7 @@ export const CAMPUS = {
   description:
     'Located in Injambakkam, our K‑12 ECR school is a sanctuary of interactive learning. Designed to connect children with nature, it features sunlit spaces, caves, and open vistas, inaugurated in 2018.',
   highlights: [
-    { label: 'Eco‑friendly Learning Spaces', icon: Leaf },
+    { label: 'Heritage Campus in the heart of the city', icon: Leaf },
     { label: '250-seat Performance Venue', icon: Theater },
     { label: 'MakerSpace & Science Labs', icon: FlaskConical },
     { label: 'Sports Facilities', icon: Trophy },
@@ -91,8 +91,8 @@ export const HERO = {
 
 /** Verified highlights for this campus. */
 export const HIGHLIGHTS = [
-  { icon: GraduationCap, title: 'IB World School', text: 'IB Primary Years Programme and IB Diploma Programme at one location.' },
-  { icon: Award, title: 'Cambridge International', text: 'Cambridge Lower Secondary and IGCSE for Grades 6 to 10.' },
+  { icon: GraduationCap, title: 'IB PYP', text: "Chennai's first IB PYP school, offering the programme from Toddler to Grade 5." },
+  { icon: Award, title: 'Cambridge International', text: 'Cambridge Lower Secondary and IGCSE for Grades 6 to 10. Students continue through Grades 11 and 12 with the IB Diploma Programme.' },
   { icon: Sparkles, title: 'Toddler to Grade 12', text: 'A complete K‑12 school with 1:12 ratios in the Early School.' },
   { icon: MapPinned, title: 'Injambakkam, ECR', text: 'Sunlit spaces, caves and open vistas, inaugurated in 2018.' },
 ];

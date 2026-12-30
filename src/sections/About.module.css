@@ -145,6 +145,45 @@
   border-radius: 6px;
 }
 
+.founderArtwork {
+  position: relative;
+  container-type: inline-size;
+}
+
+.founderQuote {
+  position: absolute;
+  top: 46.5%;
+  left: 41.5%;
+  display: grid;
+  align-content: center;
+  gap: 0.35cqw;
+  width: 57.5%;
+  height: 28%;
+  padding: 0.5cqw 0.7cqw;
+  overflow: hidden;
+  background: #fff;
+  color: #8d6b4d;
+  text-align: center;
+}
+
+.quoteSanskrit,
+.quoteTranslation {
+  margin: 0;
+}
+
+.quoteSanskrit {
+  font-family: 'Nirmala UI', 'Nirmala', sans-serif;
+  font-size: 2.5cqw;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.quoteTranslation {
+  font-family: var(--font-body);
+  font-size: 1.7cqw;
+  line-height: 1.3;
+}
+
 .founderBody {
   display: grid;
   gap: var(--space-4);
